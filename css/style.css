@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --lightorange: #FFFBEA;
+    --darkorange: #FFD7A8;
+    --main-color: #7F22FE;
+    --main-bg: #F8FAFC;
+    --gray: #6A7282;
+    --darkgray: #364153;
+}
+
+ul,
+a {
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+.text-purple {
+    color: var(--main-color);
+}
+
+.my-bg-gradient {
+    background: linear-gradient(90deg, #7B26FD, #5338F7);
+}
+
+.my-bg-gradient-blue {
+    background: linear-gradient(90deg, #00AEE0, #0169F9);
+}
+
+
+
+.bg-lightorange {
+    background-color: var(--lightorange);
+}
+
+.bg-lightred {
+    background-color: #FFF2F2;
+}
+
+.bg-lightblue {
+    background-color: #DBEAFE;
+}
+
+.bg-lightpurple {
+    background-color: #EDE9FE;
+}
+
+.text-purple {
+    color: #7F22FE;
+}
+
+.bg-orange {
+    background-color: var(--main-color);
+}
+
+.text-orange {
+    color: var(--main-color);
+}
+
+.main-bg {
+    background-color: var(--main-bg);
+}
+
+.text-brown {
+    color: var(--brown);
+}
+
+.fs-7 {
+    font-size: 0.75rem;
+}
+
+.fs-8 {
+    font-size: 0.6875rem;
+}
+
+.fs-9 {
+    font-size: 0.625rem;
+}
+
+.fs-10 {
+    font-size: 0.5625rem;
+}
+
+main {
+    padding-top: 80px;
+}
+
+/* =========================start of header============================== */
+
+.navbar-nav .nav-item .nav-link img {
+    width: 2.5rem;
+}
+
+#navbar .nav-link {
+    transition: all 0.2s;
+}
+
+.my-btn {
+    transition: transform 0.5s;
+}
+
+.my-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 2px 2px 2px #5338F7;
+}
+
+.layer {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.412);
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+/* =========================end of header============================== */
+/* =========================start of sec============================== */
+section input[type="search"] {
+    padding-left: 40px;
+    padding-block: 12px;
+    border-radius: 0.75rem;
+    width: 100%;
+    border: 1px solid oklch(92.8% .006 264.531);
+}
+
+
+.star {
+    width: 20px;
+    height: 20px;
+    background-color: oklch(82.8% .189 84.429);
+    color: white;
+    font-size: 10px;
+    border: 2px solid white;
+    top: -4px;
+    right: -4px;
+}
+
+.heart {
+    width: 20px;
+    height: 20px;
+    background-color: oklch(64.5% .246 16.439);
+    color: white;
+    font-size: 8px;
+    border: 2px solid white;
+    bottom: -4px;
+    right: -4px;
+}
+
+/* ======================================start of card================================*/
+
+input:not([type="search"]):not([type="checkbox"]),
+select,
+textarea {
+    padding: 12px 16px;
+    background-color: oklch(98.5% .002 247.839);
+    border: 1px solid oklch(87.2% .01 258.338);
+    border-radius: 0.75rem;
+    width: 100%;
+
+}
+
+select {
+    appearance: none;
+}
+
+.lbl {
+    color: #364153;
+    margin-bottom: 6px;
+}
+
+.input {
+    margin-bottom: 20px;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.btns button {
+    padding: 12px 20px;
+    border-radius: 0.75rem;
+}
+
+.btns button:nth-of-type(2) {
+    background-image: linear-gradient(to right, #7D25FE, #5238F6);
+}
+
+textarea {
+    resize: none;
+}
+
+
+input:not([type="checkbox"]):focus,
+select:focus,
+textarea:focus {
+    background-color: white;
+    outline: none;
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.25);
+}
+
+input[type="checkbox"]+label:hover {
+    color: rgb(40, 42, 61) !important;
+    cursor: pointer;
+}
+
+section input[type="search"] {
+    padding: 14px 16px 14px 40px;
+    border-radius: 0.75rem;
+    width: 100%;
+    border: 1px solid oklch(92.8% .006 264.531);
+}
+
+
+/* ======================================end of card================================*/
+/* ============ */
+.card-contact {
+    width: 512px;
+    height: 635px;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.person {
+    width: 96px;
+    height: 96px;
+    background-color: #3D8FFF;
+}
+
+/* Animation for navbar */
+.navbar-hide {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar-show {
+    transform: translateY(0);
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar {
+    z-index: 1030;
+}
+
+.layer {
+    z-index: 1040;
+}
